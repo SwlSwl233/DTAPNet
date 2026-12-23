@@ -1,4 +1,4 @@
-# DTAPNet 高光谱图像去噪复现
+# Deep Tensor Attention Prior Network for Hyperspectral Image Denoising
 
 独立 PyTorch 实现，对应 Shen、Liu、Li、Tian 的论文。包含 CP-ALS、DCPAM 的空间和通道注意力、ResNet / Skip / U-Net 三种先验、ADMM 展开、训练、检查点推理、模拟噪声、图表和 LDA 评估。 [论文 DOI](https://doi.org/10.1109/JSTARS.2023.3294619)
 
