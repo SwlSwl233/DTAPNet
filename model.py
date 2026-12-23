@@ -1,4 +1,3 @@
-"""CP attention (Eqs. 1–3) and unrolled ADMM (Eqs. 10–13)."""
 import torch
 from torch import nn
 from torch.nn import functional as F
