@@ -4,7 +4,6 @@ from torch.nn import functional as F
 
 
 def cp_als(features, rank, sweeps, ridge=1e-4):
-    """Return batched C, H, W factors using regularized CP-ALS."""
     dimensions = features.shape[1:]
     component = torch.arange(rank, device=features.device, dtype=features.dtype)
     factors = []
@@ -25,7 +24,6 @@ def cp_als(features, rank, sweeps, ridge=1e-4):
         factors = [factor / norm * balance for factor, norm in zip(factors, norms)]
 
     channel, height, width = factors
-    # Resolve sign ambiguity consistently without changing the CP reconstruction.
     height_sign = torch.where(height.gather(1, height.abs().argmax(1, keepdim=True)) < 0, -1., 1.)
     width_sign = torch.where(width.gather(1, width.abs().argmax(1, keepdim=True)) < 0, -1., 1.)
     return channel * height_sign * width_sign, height * height_sign, width * width_sign
