@@ -1,4 +1,3 @@
-"""Download and validate the public Pavia University and Indian Pines cubes."""
 import argparse
 from pathlib import Path
 import shutil
