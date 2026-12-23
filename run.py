@@ -1,4 +1,3 @@
-"""Train DTAPNet, denoise an HSI, and evaluate simulated or real scenes."""
 import argparse
 import json
 from pathlib import Path
