@@ -1,4 +1,3 @@
-"""Pack a local hyperspectral cube and an optional holdout rectangle for DTAPNet."""
 import argparse
 from pathlib import Path
 
