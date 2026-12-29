@@ -1,4 +1,3 @@
-"""Evaluate a trained DTAPNet on the Pavia University holdout only."""
 import argparse
 import json
 from pathlib import Path
@@ -11,7 +10,7 @@ from skimage.metrics import structural_similarity
 import torch
 
 from models.dtapnet import DTAPNet
-from pack_data import noise_cube, read_pack, validate_crop
+from data import noise_cube, read_pack, validate_crop
 
 
 @torch.inference_mode()
