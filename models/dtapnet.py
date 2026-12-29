@@ -1,4 +1,3 @@
-"""Outer ADMM unfolding and learnable penalty parameter."""
 import torch
 from torch import nn
 
