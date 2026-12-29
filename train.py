@@ -1,4 +1,3 @@
-"""Train one DTAPNet backbone on patches sampled outside the packed holdout."""
 import argparse
 import json
 from pathlib import Path
@@ -8,7 +7,7 @@ import torch
 from torch.nn import functional as F
 
 from models.dtapnet import DTAPNet
-from pack_data import noise_cube, read_pack
+from data import noise_cube, read_pack
 
 
 def patch_positions(shape, size, holdout):
