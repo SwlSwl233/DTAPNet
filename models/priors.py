@@ -1,4 +1,3 @@
-"""Three image priors with injectable DCPAM blocks."""
 import torch
 from torch import nn
 from torch.nn import functional as F
@@ -16,7 +15,6 @@ def block(input_channels, output_channels):
 
 
 class DCPAMUNet(nn.Module):
-    """U-Net prior with an always-on CP attention block at each decoder stage."""
 
     def __init__(self, bands, width, rank, sweeps, attention=DCPAM):
         super().__init__()
@@ -42,7 +40,6 @@ class DCPAMUNet(nn.Module):
 
 
 class DCPAMResNet(nn.Module):
-    """Residual bottleneck prior (Fig. 5)."""
 
     def __init__(self, bands, width, rank, sweeps, attention=DCPAM):
         super().__init__()
@@ -62,7 +59,6 @@ class DCPAMResNet(nn.Module):
 
 
 class DCPAMSkipNet(nn.Module):
-    """Two downsampling and upsampling levels with projected skip connections."""
 
     def __init__(self, bands, width, rank, sweeps, attention=DCPAM):
         super().__init__()
